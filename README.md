@@ -33,3 +33,8 @@ A collection of solidworks CSWA practice models recreated (in solidworks) for le
 
 - **18-12-2026** – CSWA_10_10A
   <img width="222.5" height="161.25" alt="CSWA_10_10A" src="https://github.com/user-attachments/assets/583ec78e-c377-4d33-85fb-2bf8209c41af" />
+
+- **19-12-2026** – CSWA_10_10B
+  <img width="239" height="147.33" alt="CSWA_10_10B" src="https://github.com/user-attachments/assets/1281ab53-f1b2-45a1-b163-43e5fd7da449" />
+
+  
